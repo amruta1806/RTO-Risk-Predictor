@@ -1,0 +1,17 @@
+{
+  "best_model": "Logistic Regression",
+  "threshold": 0.3,
+  "train_size": 4000,
+  "test_size": 1000,
+  "accuracy": 0.686,
+  "precision": 0.450261780104712,
+  "recall": 0.6231884057971014,
+  "f1": 0.5227963525835866,
+  "roc_auc": 0.7433141164224518,
+  "avg_precision": 0.5350098369042682,
+  "brier": 0.16848595723823304,
+  "tn": 514,
+  "fp": 210,
+  "fn": 104,
+  "tp": 172
+}

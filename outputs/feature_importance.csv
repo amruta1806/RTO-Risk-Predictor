@@ -1,0 +1,24 @@
+feature,importance
+pincode_rto_rate,0.6064793726348346
+is_cod,0.46313553872876495
+previous_rto_count,0.36329958690411623
+discount_pct,0.3256172472878995
+delivery_attempts,0.3138667102970166
+product_category_Grocery,0.28452213059257836
+courier_partner_XpressBees,0.2720338085055975
+address_quality_score,0.2716325017344605
+courier_partner_Ecom Express,0.26556992418685854
+city_tier_Tier 1,0.25699396181191514
+product_category_Books,0.23957502372366374
+city_tier_Tier 3,0.22967179742597849
+product_category_Fashion,0.2224053122150497
+product_category_Beauty,0.20211776029893702
+product_category_Home,0.1979208492748274
+city_tier_Tier 2,0.1721473017181637
+order_hour,0.12948392843150788
+previous_orders,0.09982114334909886
+courier_partner_Delhivery,0.07379003515115204
+high_value,0.06216161552309636
+courier_partner_BlueDart,0.0474192931124498
+product_category_Electronics,0.04291739071889905
+order_value,0.013678618302626174
